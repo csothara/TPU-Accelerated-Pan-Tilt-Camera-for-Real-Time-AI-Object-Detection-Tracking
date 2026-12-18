@@ -1,0 +1,7 @@
+# Boot configuration
+Overlays are configured with `rsetup`.
+
+- `rk3399-i2c7.dtbo`: enables the I2C7 bus (PCA9685 servo driver)
+- `rock-4-rpi-camera-v2.dtbo`: enables the Raspberry Pi Camera v2 (IMX219) on the CSI connector
+
+Kernel: 6.1.115-8-rk2501 (Debian 12)
