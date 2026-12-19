@@ -6,6 +6,7 @@ through a PCA9685 (I2C), MJPEG video stream and browser-based controls.
 A shout-out to my friend and also brother from Sweden, a cybersecurity expert, who gifted me the single board computer Radxa Rock 4SE and the Google Coral M.2 Accelerator simple Edge TPU which I'm using in this project and who also helped me setting up the SBC and got me into ssh.
 
 <img width="720" height="540" alt="IMG_7193" src="https://github.com/user-attachments/assets/6aed220e-bb06-44d3-8866-8da46a1877eb" />
+demo: https://drive.google.com/file/d/1LmoKRl1RxfBXq_UY-jjVpwGcYLiJmucv/view
 
 ## How it works
 1. GStreamer captures `/dev/video0` (NV12 1280x720), converts it to RGB 640x360
